@@ -1,0 +1,11 @@
+{
+  "min_free_percent": 20,
+  "fail_free_percent": 10,
+  "max_folder_mb": 100,
+  "max_file_mb": 10,
+  "fail_file_mb": 50,
+  "folders_to_watch": [
+    "."
+  ],
+  "disk_path": "."
+}

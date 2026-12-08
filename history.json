@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-12-08T19:10:02",
+    "results": [
+      {
+        "name": "DiskSpaceCheck",
+        "status": "OK",
+        "detail": "35.4% free on '.' (41.9 GB / 118.5 GB) [warn < 20%, fail < 10%]"
+      },
+      {
+        "name": "FolderSizeCheck",
+        "status": "OK",
+        "detail": "All 1 folder(s) within 100 MB limit (largest: '.' at 0.02 MB)"
+      },
+      {
+        "name": "LargeFileCheck",
+        "status": "OK",
+        "detail": "Scanned 5 file(s) across 1 folder(s); all <= 10 MB"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T19:11:22",
+    "results": [
+      {
+        "name": "DiskSpaceCheck",
+        "status": "OK",
+        "detail": "35.1% free on '.' (41.6 GB / 118.5 GB) [warn < 20%, fail < 10%]"
+      },
+      {
+        "name": "FolderSizeCheck",
+        "status": "OK",
+        "detail": "All 1 folder(s) within 100 MB limit (largest: '.' at 0.02 MB)"
+      },
+      {
+        "name": "LargeFileCheck",
+        "status": "OK",
+        "detail": "Scanned 5 file(s) across 1 folder(s); all <= 10 MB"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T19:31:37",
+    "results": [
+      {
+        "name": "DiskSpaceCheck",
+        "status": "OK",
+        "detail": "32.5% free on '.' (38.5 GB / 118.5 GB) [warn < 20%, fail < 10%]"
+      },
+      {
+        "name": "FolderSizeCheck",
+        "status": "OK",
+        "detail": "All 1 folder(s) within 100 MB limit (largest: '.' at 0.02 MB)"
+      },
+      {
+        "name": "LargeFileCheck",
+        "status": "OK",
+        "detail": "Scanned 5 file(s) across 1 folder(s); all <= 10 MB"
+      }
+    ]
+  }
+]
